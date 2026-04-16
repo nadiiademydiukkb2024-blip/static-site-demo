@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Резюме - Демидюк Надія</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <button id="theme-toggle" class="theme-btn">Змінити тему 🌓</button>
+
+  <body>
+    <div class="resume-wrapper">
+      <header class="resume-header">
+        <div class="name-block">
+          <h1 class="resume-name">Демидюк<br />Надія Анатоліївна</h1>
+          <p class="subtitle">Кібербезпека / IT-рішення</p>
+        </div>
+
+        <div class="resume-contacts">
+          <p><i class="fas fa-envelope"></i> nadiia.demydiuk.kb.2024@lpnu.ua</p>
+          <p><i class="fas fa-phone"></i> +380977615183</p>
+          <p><i class="fas fa-location-dot"></i> Львів, Україна</p>
+          <p><i class="fas fa-cake-candles"></i> 17.11.2007</p>
+        </div>
+      </header>
+
+      <div class="accent-line"></div>
+
+      <main class="resume-main">
+        <section class="left-column">
+          <div class="resume-section">
+            <h2>Про мене</h2>
+            <p>
+              Студентка Національного університету «Львівська політехніка»,
+              спеціальність «Кібербезпека». Цікавлюся інформаційною безпекою,
+              веб-технологіями та сучасними ІТ-рішеннями. Постійно розвиваю свої
+              технічні навички та прагну застосовувати знання на практиці.
+              Відповідальна, організована та мотивована до професійного розвитку
+              в сфері IT.
+            </p>
+          </div>
+
+          <div class="resume-section">
+            <h2>Освіта</h2>
+            <ul class="education-list">
+              <li>
+                <span class="year"> (2024 – теперішній час)</span>
+                <strong
+                  >Національний університет «Львівська політехніка»</strong
+                >
+                <p>Спеціальність «Кібербезпека»</p>
+              </li>
+              <li>
+                <span class="year">(2013 – 2024)</span>
+                <strong>Цмінівський ліцей, Волинська область</strong>
+                <p>повна загальна середня освіта</p>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="right-column">
+          <div class="resume-section">
+            <h2>Навички</h2>
+            <ul class="skills-list">
+              <li>Основи програмування</li>
+
+              <li>Основи веб-розробки</li>
+
+              <li>Базові знання кібербезпеки</li>
+
+              <li>Робота з комп’ютерними мережами</li>
+
+              <li>Вміння працювати в команді</li>
+
+              <li>Аналітичне мислення та вирішення проблем</li>
+            </ul>
+          </div>
+
+          <div class="resume-section">
+            <h2>Мови</h2>
+            <ul class="languages-list">
+              <li>
+                <span>Українська - рідна </span>
+                <div class="level-bar"><div class="level native"></div></div>
+              </li>
+              <li>
+                <span>Англійська - B1-B2 </span>
+                <div class="level-bar"><div class="level b2"></div></div>
+              </li>
+              <li>
+                <span>Польська - B1 </span>
+                <div class="level-bar"><div class="level b1"></div></div>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+    </div> 
+
+
+<section class="reviews-section">
+    <h2>Відгуки роботодавців</h2>
+    <div id="comments-container">Завантаження відгуків...</div>
+</section>
+
+<footer id="footer">
+    <p id="browser-info"></p>
+</footer>
+
+<div id="feedback-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" id="close-modal">&times;</span>
+        <h2>Зворотній зв'язок</h2>
+        <form action="https://formspree.io/f/mzdkwpng" method="POST">
+            <label>Ім'я: <input type="text" name="name" required></label>
+            <label>Email: <input type="email" name="email" required></label>
+            <label>Телефон: <input type="tel" name="phone" required></label>
+            <label>Повідомлення: <textarea name="message" rows="4" required></textarea></label>
+            <button type="submit" class="submit-btn">Відправити</button>
+        </form>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
